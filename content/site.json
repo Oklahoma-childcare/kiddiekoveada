@@ -1,0 +1,26 @@
+{
+  "name": "Kiddie Kove Daycare, Inc.",
+  "shortName": "Kiddie Kove",
+  "tagline": "A gentle place for little discoveries.",
+  "license": "K830057439",
+  "address": "16086 CR 3540",
+  "city": "Ada",
+  "state": "OK",
+  "zip": "74820",
+  "phone": "580-320-7838",
+  "email": "kkovedaycare@gmail.com",
+  "director": "Ysabela Mitchell",
+  "openDays": "Monday\u2013Friday",
+  "hours": "6:45 AM \u2013 5:45 PM",
+  "qualityStars": "5",
+  "capacity": 60,
+  "ages": [
+    "Infants (0\u201311 months)",
+    "Toddlers (12\u201323 months)",
+    "Preschool (24\u201348 months)"
+  ],
+  "acceptsSubsidy": true,
+  "facebookUrl": "https://www.facebook.com/p/Kiddie-Kove-Daycare-Latta-61567475283724/",
+  "facebookConfirmed": false,
+  "officialUrl": "https://childcarefind.okdhs.org/providers/K830057439"
+}
